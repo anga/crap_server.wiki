@@ -20,7 +20,11 @@ Now, put this inside:
       end
     end
 
-Now you can test it with:
+Run it with:
+
+`ruby my_server.rb´
+
+Now you can test it in a new command line with:
 
 `telnet 127.0.0.1 7331`
 
