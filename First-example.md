@@ -28,7 +28,7 @@ Now you can test it in a new command line with:
 
 `telnet 127.0.0.1 7331`
 
-The server will echo your message until you write `exit`. When you write ´exit´, the server will close the connection.
+The server will echo your message until you write `exit`. When you write `exit`, the server will close the connection.
 
 Lets explain it line by line.
 
