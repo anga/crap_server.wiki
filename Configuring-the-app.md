@@ -1,11 +1,11 @@
 In the first tutorial we saw one of some available options. In this chapter we will see more options.
 
 To configure your app, you need to do this:
-
+```ruby
     CrapServer::Application.configure do |conf|
        # conf.some_config_option = some_value
     end
-
+```
 Note that this need to be executed before execute `run!` method.
 
 ### List of options:
